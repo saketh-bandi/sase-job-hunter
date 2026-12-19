@@ -1388,3 +1388,13 @@ https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043
 https://www.tesla.com/careers/search/job/292512
 https://www.tesla.com/careers/search/job/293227
+https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
+https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
+https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
+https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
+https://careers.cisco.com/global/en/job/2025924
+https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924
+https://www.tesla.com/careers/search/job/283995
+https://www.tesla.com/careers/search/job/293427
+https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003
+https://www.rubrik.com/company/careers/departments/job.8187334
